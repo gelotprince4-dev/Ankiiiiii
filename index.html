@@ -1,0 +1,30 @@
+
+<!DOCTYPE html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedCards Pro</title>
+<style>
+body{font-family:Arial;max-width:1000px;margin:20px}
+button,input,textarea,select{padding:8px;margin:4px}
+#canvas{border:1px solid #999;max-width:100%}
+.card{border:1px solid #ccc;padding:10px;margin-top:10px}
+</style></head><body>
+<h2>MedCards Pro</h2>
+
+<h3>Image Occlusion Card</h3>
+<input type="file" id="imgFile"><br>
+<canvas id="canvas"></canvas><br>
+<button id="saveBtn">Save Occlusion Card</button>
+
+<h3>Review</h3>
+<button id="loadBtn">Load Due Cards</button>
+<div id="review" class="card"></div>
+
+<h3>Statistics</h3>
+<div id="stats"></div>
+
+<h3>Sync</h3>
+<input type="file" id="importFile">
+<button id="exportBtn">Export Sync File</button>
+
+<script src="app.js"></script>
+</body></html>
